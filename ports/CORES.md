@@ -96,7 +96,7 @@ works only for a program that draws through that driver.
 | Resolution, 640 x 240 | `pnd_w`, `pnd_h`, `PND_240P` | Yes | `PND_240P` yes. The window's size is the start script's to pass on | No: the game's own 640 x 480 |
 | Vertical sync, Frame rate | `PND_VSYNC`, `PND_HZ` | Yes | Not yet: a pull request in Pinedra GPU adds them | No |
 | Textures, Mipmaps | `PND_TEX16`, `PND_MIPMAPS` | Yes | No | No |
-| Performance overlay | The driver reads `all.cfg`'s `overlay=` | Yes | Yes | A port's own, where it has one: Crazy Taxi's arcade version reads the setting itself, its Dreamcast version shows none |
+| Performance overlay | The driver reads `all.cfg`'s `overlay=` | Yes | Yes | A port's own, where it has one: both versions of Crazy Taxi read the setting themselves |
 | Start animation | The driver plays it. `PND_SPLASH=0` turns it off | Yes | No animation | Its ports play their own, off with the setting |
 | TV game mode | The driver reads `all.cfg`'s `tv_game=` | Yes | Not yet: the same pull request | No |
 | Processor clock | The GL driver reads `all.cfg`'s `cpu_mhz=` | Yes | The start script has to set it | The start script sets it (`crazytaxi/run.sh`) |
@@ -138,8 +138,9 @@ one: **GPU clock (SPEC VR2)**, `vr2_mhz=` in `all.cfg`, 133, 120, 109 or 100 MHz
 clock from its option word, bits 67:66, which MiSTer's main program keeps in the title's settings file
 (`config/NAME.CFG`) and gives the core at its load. Pinedra Collection writes the choice into those
 files of the core's titles with the Display page's bits (`osd_files`), so no word of the daemon's and
-nothing in the core is needed. The core's OSD has the same line. What is chosen there holds for that
-run, and Pinedra Collection's value is back at its next start.
+nothing in the core is needed. The core's OSD has the same line when the core is loaded by itself. Under
+Pinedra Collection's titles it is not shown (from core 0.2.2 on): the daemon's word that hides the analog
+video lines takes it out too.
 
 ## Adding a title on another core
 

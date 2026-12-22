@@ -27,10 +27,10 @@ pin() {
     echo "$5  $W/$4" | sha256sum -c --quiet
     echo "$url $5 $(wc -c < "$W/$4") unpack $1" >> "$O/source.txt"
 }
-pin arcade crazy-taxi-naomi-port 0.1.1 crazytaxi-mister-0.1.1.tar.gz \
-    a6b5d0d0c6d97faaab118adf054b1a2d3e98c85749a40692a97ba15d8fa3afb7
-pin dc crazy-taxi-dreamcast-port 0.1.1 crazytaxi-dc-mister-0.1.1.tar.gz \
-    0fa83cafefb577d7467719f57e8fa5abe0eac472969290719171299c8016bd64
+pin arcade crazy-taxi-naomi-port 0.1.2 crazytaxi-mister-0.1.2.tar.gz \
+    35ea6f40456b49de17822d4a00c1280f6fa17ca36543b8054992ff9ac5926447
+pin dc crazy-taxi-dreamcast-port 0.1.3 crazytaxi-dc-mister-0.1.3.tar.gz \
+    e796d62227234e7b231f26a56b6bcad0bee53e9338e93d464aa39b98b8e11432
 cp "$HERE/VERSION" "$O/VERSION"
 install -m 755 "$HERE/run.sh" "$O/run.sh"
 install -m 755 "$HERE/prepare.sh" "$O/prepare.sh"

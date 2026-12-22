@@ -59,7 +59,9 @@ outside that folder: Pinedra's release carries the three small files alone.
 - **A version whose files could not be made** (a full card, a set of another revision, a disc of another region)
   has no `prepared` file in its folder. Launch then makes them first, in Pinedra Collection's window
   (`pinedra_engine.py prepare crazytaxi VERSION`), and shows the reason where that fails again. A start that fails
-  for another reason brings Pinedra Collection's error screen with the log's last lines.
+  for another reason brings Pinedra Collection's error screen with the log's last lines. The programs end with a
+  status and a last line of their own for a core that stops answering (6) and for one that did not start at its
+  load (7).
 - **The core** is `pinedra/vr2core/Pinedra SPEC VR2.rbf` (`ports/vr2core`), a folder the SPEC VR2 titles share. It
   comes with the first of them.
 - **Its page** has Version, which lists the versions whose files are there, and Analog video. The picture is the
@@ -68,10 +70,13 @@ outside that folder: Pinedra's release carries the three small files alone.
   `run.sh`, which reads the page's Version (`version=` in `settings/crazytaxi.cfg`) and takes the other version
   where the chosen one's files are not there. The game starts with the processor at the clock chosen in Settings.
 - **Leaving.** The OSD's Quit to Pinedra Collection. The game ends when its core is taken away.
-- **Update.** A new pin here reaches a player with Pinedra's update. The game keeps its place in MiSTer's menu and
-  starts from there with the programs it has, so `run.sh` and `prepare.sh` have to work with the programs of the
-  pin before too. In Pinedra Collection its picture says UPDATE, and its Launch, there Update and launch, fetches
-  the new packages first, which needs the MiSTer online. The files made from the player's own stay as they are.
+- **Update.** A new pin here reaches a player with Pinedra's update. Pinedra Collection fetches its packages when
+  it starts, by itself: a window "Updating Crazy Taxi" with the install window's ring, which closes when it is
+  done (`pin_update_next`, `pinedra_engine.py pinned crazytaxi`). Nothing is asked of the player, and the game
+  shows no UPDATE. Until Pinedra Collection has been started once, the game starts with the programs it has, from
+  MiSTer's menu too, so `run.sh` and `prepare.sh` have to work with the programs of the pin before. Without a
+  network the window says why, and the next start of Pinedra Collection tries again. The files made from the
+  player's own stay as they are. The daemon holds a start of the game back while the engine is still unpacking.
 - **Delete** removes the data folder and the unpacked programs. Move works as for Pinedra's other titles.
 
 There is no setup script of a port's, no main program of its own, no section in `MiSTer.ini` and no entry under
