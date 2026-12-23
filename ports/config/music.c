@@ -897,6 +897,8 @@ static const struct { const char *id, *src; } SRC[] = {
     { "tyrian", "t music.mus|tyrian21/music.mus" },
     { "mdk", "sni TRAVERSE" },
     { "darkforces", "gob SOUNDS.GOB" },
+    /* Power Stone 2 (kimchiman52's port): the disc's ADX files, at the top of the files prepare.sh takes out of it */
+    { "powerstone2", "a data" },
 #ifdef PND_OVERLAY
 #include "overlay/music_src.inc"
 #endif

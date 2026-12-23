@@ -46,11 +46,12 @@ library, under the GNU Lesser General Public License, version 3 (github.com/cata
 | Zero Gunner 2 | Tourniquet's port for the SPEC VR2 core | gitlab.com/DecompRecomp/zerogunner2-recomp | as stated there |
 | Chaos Field | hust's port for the SPEC VR2 core | archive.org/details/chaosfield-mister | AGPL 3 |
 | Crazy Taxi, the Dreamcast game | Pinedra's port for the SPEC VR2 core, on the crazy-taxi-decomp project's decompilation | gitlab.com/catallo/crazy-taxi-dreamcast-port | as stated there |
+| Power Stone 2 | kimchiman52's port for the SPEC VR2 core, on Subarasheese's powerstone2-decomp and its native port; it holds the Sonic Adventure decompilation's SH-4 maths library (used with its author's permission to that project) and code made from the game's program file | github.com/kimchiman52/REPOSITORY-NAME-TO-FILL-IN | no licence stated (the decompilation, the SPEC VR2 port kit it builds on); private use only, as the package's THIRD-PARTY.txt says |
 
 The catalogue pins each tested release by its SHA-256. Pinedra Collection downloads it from its author's
 repository when a player installs the game.
 
-The Pinedra SPEC VR2 core, which Crazy Taxi's two versions, Giga Wing 2, Zero Gunner 2, Chaos Field, Ikaruga and Under Defeat run on, comes with Pinedra Collection's release as its own
+The Pinedra SPEC VR2 core, which Crazy Taxi's two versions, Giga Wing 2, Zero Gunner 2, Chaos Field, Ikaruga, Under Defeat and Power Stone 2 run on, comes with Pinedra Collection's release as its own
 repository releases it (github.com/pinedra-collection/pinedra-gpu-spec-vr2, the core file pinned by SHA-256 in
 `ports/vr2core`), under that repository's terms.
 
