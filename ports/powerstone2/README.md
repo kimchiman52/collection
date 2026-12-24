@@ -1,8 +1,8 @@
 # Power Stone 2 (kimchiman52's port)
 
 <https://github.com/kimchiman52/powerstone2-mister>. Nothing of it is built or carried here: Pinedra Collection
-downloads the release's package, `powerstone2-mister-VERSION.tar.gz`, and unpacks it into `pinedra/powerstone2`.
-On a 15 kHz CRT, set Settings' VSync follows to Analog video.
+downloads the release's package, `powerstone2-pinedra-collection-VERSION.tar.gz`, and unpacks it into
+`pinedra/powerstone2`. On a 15 kHz CRT, set Settings' VSync follows to Analog video.
 
 | File | What |
 |---|---|
