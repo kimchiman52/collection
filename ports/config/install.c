@@ -259,6 +259,10 @@ static const rule GIGAWING2[] = {
 static const rule ZEROGUNNER2[] = {
     R("", "zerogu2.zip", "", 1, 1, PAK_ANY, NULL, NULL),
 };
+/* KOF Neowave (ports/kofneowave, Tourniquet's port too): as Giga Wing 2 */
+static const rule KOFNEOWAVE[] = {
+    R("", "kofnw.zip", "", 1, 1, PAK_ANY, NULL, NULL),
+};
 static const rule CRAZYTAXI[] = {
     R("", "crzytaxi.zip", "arcade", 0, 1, PAK_ANY, "naomi.zip", NULL),
     R("", "naomi.zip", "arcade", 0, 1, PAK_ANY, "crzytaxi.zip", NULL),
@@ -278,6 +282,20 @@ static const rule CHAOSFIELD[] = {
     R("", "gdl-0025.chd", "", 1, 1, PAK_ANY, NULL, NULL),
     R("", "cfield.zip", "", 1, 1, PAK_ANY, NULL, NULL),
     R("", "naomi.zip", "", 0, 1, PAK_ANY, NULL, NULL),   /* the BIOS for NAOMI BIOS On, where cfield.zip has none */
+};
+/* Virtua Tennis 2 (ports/virtuatennis2, Tourniquet's port for the SPEC VR2 core): MAME's vtennis2 set, gds-0015a.chd
+ * with vtennis2.zip (the PIC, whose key decrypts the disc's image), both needed, into the game's folder as they are.
+ * The folder's prepare.sh makes what the program reads from them */
+static const rule VIRTUATENNIS2[] = {
+    R("", "gds-0015a.chd", "", 1, 1, PAK_ANY, NULL, NULL),
+    R("", "vtennis2.zip", "", 1, 1, PAK_ANY, NULL, NULL),
+};
+/* Border Down (ports/borderdown, hust's port for the SPEC VR2 core), as Chaos Field: MAME's bdrdown set,
+ * gdl-0023a.chd with bdrdown.zip (the PIC), both needed */
+static const rule BORDERDOWN[] = {
+    R("", "gdl-0023a.chd", "", 1, 1, PAK_ANY, NULL, NULL),
+    R("", "bdrdown.zip", "", 1, 1, PAK_ANY, NULL, NULL),
+    R("", "naomi.zip", "", 0, 1, PAK_ANY, NULL, NULL),   /* the BIOS for NAOMI BIOS On, where bdrdown.zip has none */
 };
 /* hust's Under Defeat, as Ikaruga: MAME's undefeat set, gdl-0035.chd with undefeat.zip (the PIC, and the NAOMI's
  * BIOS and default settings EEPROM the game takes from it), into roms/undefeat, both needed; the PIC by itself
@@ -611,6 +629,9 @@ static const game_rules GAMES[] = {
     G("chaosfield", CHAOSFIELD, -1, "Chaos Field needs the arcade's GD-ROM as MAME's cfield set has it: gdl-0025.chd "
       "and cfield.zip, both. naomi.zip is needed only for starting through the NAOMI's BIOS, and only where your "
       "cfield.zip doesn't have the BIOS.", "gdl-0025.chd and cfield.zip"),
+    G("borderdown", BORDERDOWN, -1, "Border Down needs the arcade's GD-ROM as MAME's bdrdown set has it: gdl-0023a.chd "
+      "and bdrdown.zip, both. naomi.zip is needed only for starting through the NAOMI's BIOS, and only where your "
+      "bdrdown.zip doesn't have the BIOS.", "gdl-0023a.chd and bdrdown.zip"),
     G("powerstone2", POWERSTONE2, -1, "Power Stone 2 needs the image of your own USA Dreamcast disc (T-1211N, "
       "version 1.000): a .gdi or a .cue with its track files, or a .chd. Other releases don't work.",
       "the disc's image (.gdi or .cue with its tracks, or a .chd with Power Stone 2 in its name)"),
@@ -622,6 +643,10 @@ static const game_rules GAMES[] = {
       "set.", "gwing2.zip"),
     G("zerogunner2", ZEROGUNNER2, -1, "Zero Gunner 2 needs the arcade game's ROM set as MAME names it: zerogu2.zip. No "
       "BIOS set.", "zerogu2.zip"),
+    G("kofneowave", KOFNEOWAVE, -1, "KOF Neowave needs the arcade game's ROM set as MAME names it: kofnw.zip. No BIOS "
+      "set.", "kofnw.zip"),
+    G("virtuatennis2", VIRTUATENNIS2, -1, "Virtua Tennis 2 needs the arcade's GD-ROM as MAME's vtennis2 set has it: "
+      "gds-0015a.chd and vtennis2.zip, both. No BIOS set.", "gds-0015a.chd and vtennis2.zip"),
     GS("openlara", TR, GOG_TR, "Tomb Raider (1996) is on GOG and Steam (Tomb Raider I).",
       "GAME.GOG and GAME.DAT (the CD image, plus 02.mp3 to 10.mp3 for the music), or the CD's DATA and FMV folders"),
     G("homeworld", HOMEWORLD, 2, "Homeworld is sold in the Homeworld Remastered Collection on GOG and Steam, which "
@@ -2013,6 +2038,9 @@ int install_size_mb(const char *game_id)
         { "mdk", 155 },
         { "darkforces", 70 }, { "pilotwings64", 20 },
         { "crazytaxi", 1320 }, { "gigawing2", 150 }, { "zerogunner2", 150 }, { "chaosfield", 530 }, { "maldita", 120 },
+        { "kofneowave", 230 },    /* a set with other file names is written out a second time */
+        { "virtuatennis2", 300 },
+        { "borderdown", 420 },
         { "powerstone2", 1550 },
 #ifdef PND_OVERLAY
 #include "overlay/install_sizes.inc"

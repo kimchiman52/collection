@@ -41,7 +41,13 @@ This release has:
   the Pinedra SPEC VR2 core)
 - Zero Gunner 2 (Tourniquet's port: the arcade game's own program, drawn by
   the Pinedra SPEC VR2 core)
+- KOF Neowave, The King of Fighters Neowave (Tourniquet's port: the arcade
+  game's own program, drawn by the Pinedra SPEC VR2 core)
+- Virtua Tennis 2 (Tourniquet's port: the arcade game's own program, drawn
+  by the Pinedra SPEC VR2 core)
 - Chaos Field (hust's port: the arcade game's own program, drawn by the
+  Pinedra SPEC VR2 core)
+- Border Down (hust's port: the arcade game's own program, drawn by the
   Pinedra SPEC VR2 core)
 - Pilotwings 64 (Turbochop's port, which Pinedra Collection installs from
   their GitHub)
@@ -206,6 +212,7 @@ newer one puts UPDATE on the game's picture and an Update button beside
 Launch. Settings, General, Check for updates turns this off: nothing is asked,
 no UPDATE shows and no title pictures are downloaded until you turn it on
 again.
+New versions of Ikaruga and Under Defeat come with an update of Pinedra instead.
 
 Power Stone 2 is kimchiman52's port of Capcom's Dreamcast game, on the Pinedra
 SPEC VR2 core. It needs the image of your own USA disc (T-1211N, version
@@ -307,6 +314,23 @@ Zero Gunner 2 is Tourniquet's port of Psikyo's arcade game, on the same core.
 It needs MAME's `zerogu2.zip` and no BIOS set, and installs as Giga Wing 2
 does. Tourniquet's port: https://gitlab.com/DecompRecomp/zerogunner2-recomp
 
+KOF Neowave is Tourniquet's port of The King of Fighters Neowave, Sammy's and
+SNK Playmore's arcade game for the Atomiswave, on the same core. It needs
+MAME's `kofnw.zip` and no BIOS set, and installs as Giga Wing 2 does. The
+Japanese version's set alone (`kofnwj.zip`) does not work. A is the light kick,
+B the strong kick, X the light punch, Y the strong punch and R the fifth
+button; Select puts in a coin. Tourniquet's port:
+https://gitlab.com/DecompRecomp/kofnw-recomp
+
+Virtua Tennis 2 is Tourniquet's port of Sega's arcade game, on the same core.
+It needs the arcade's GD-ROM as MAME's vtennis2 set has it: `gds-0015a.chd`
+and `vtennis2.zip`, both, and no BIOS set. Its program is downloaded when you
+install the game, so the MiSTer has to be online then. Right after that the
+install makes the game's file from the disc image. A match needs the
+Processor clock at 1000 MHz (Settings, General) for 60 frames a second. To
+leave, open the OSD and choose Quit to Pinedra Collection. Tourniquet's port:
+https://gitlab.com/DecompRecomp/vtennis2-recomp
+
 Chaos Field is hust's port of MileStone's arcade game, on the same core. It
 needs the arcade's GD-ROM as MAME's cfield set has it: `gdl-0025.chd` and
 `cfield.zip`, both. Its program is downloaded when you install the game, so
@@ -318,6 +342,17 @@ board's own start screens; it needs the BIOS, which is in MAME's cfield.zip or
 in naomi.zip. To leave, open the OSD and choose
 Quit to Pinedra Collection. hust's port:
 https://archive.org/details/chaosfield-mister
+
+Border Down is hust's port of G.rev's arcade game, on the same core. It needs
+the arcade's GD-ROM as MAME's bdrdown set has it (Rev A): `gdl-0023a.chd` and
+`bdrdown.zip`, both. It installs as Chaos Field does: its program is
+downloaded, so the MiSTer has to be online, and then the game's files are
+prepared, which takes a few minutes. A is the shot (hold it to keep firing,
+tap it for homing shots), B the laser and X the ship's speed; Select puts in a
+coin. NAOMI BIOS on the game's Settings starts it through the arcade board's own start screens;
+it needs the BIOS, which is in MAME's bdrdown.zip or in naomi.zip. To leave,
+open the OSD and choose Quit to Pinedra Collection. hust's port:
+https://archive.org/details/borderdown-mister
 
 Maldita Castilla is Locomalito's freeware game of 2012, with music by
 Gryzor87: "Get the game" downloads it (64 MB). The left stick or the D-pad
@@ -365,10 +400,17 @@ from their own files, as the games play it: pick a game, then a track, and the
 game's next tracks follow. It keeps playing while you browse Pinedra Collection
 and stops when a game starts. Start stops it. Right from a game's tracks goes to
 the Visualizer button: the music's pictures, full screen (left and right change
-them, B goes back). Each game and track shows its music's format: OGG, MP3, WAV,
-MIDI, ADX, OPL (the FM synthesizer Heretic, Hexen and Tyrian play their music on) or AICA
-(the arcade's sound chip, for Ikaruga's music: it needs Ikaruga 0.2.2 or later,
-and the game started once, which unpacks the disc).
+them, B goes back). The tracks go by their titles on the game's soundtrack where
+they have one, and by where they play in the game where they have none. Each game
+and track shows its music's format: OGG, MP3, WAV, MIDI, ADX, OPL (the FM
+synthesizer Heretic, Hexen and Tyrian play their music on), ORG (Cave Story's own
+songs, played with the game's instruments), WXD (Homeworld's own music file: it
+needs Homeworld 0.1.2 or later) or AICA (the arcade's sound chip, for Ikaruga's
+music: it needs Ikaruga 0.2.2 or later). Ikaruga, Under Defeat and Cave Story
+unpack their files at the game's first start, so start the game once to see its
+music here. Crazy Taxi's music is the Dreamcast version's. Some games keep their
+music in a form the Music Player cannot read: Pilotwings 64, Animal Crossing,
+Giga Wing 2, Zero Gunner 2 and the arcade version of Crazy Taxi.
 
 Pinedra Collection's Settings, General, Processor clock sets how fast the
 MiSTer's processor runs while Pinedra's games run: 800 MHz as it comes, 1000
