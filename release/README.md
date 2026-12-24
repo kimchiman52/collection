@@ -215,7 +215,7 @@ downloaded when you install the game, so the MiSTer has to be online then.
 Right after that the install takes the game's files out of the image, in a
 minute or two. Pads work as Dreamcast pads; set the buttons once in the OSD.
 To leave, open the OSD and choose Quit to Pinedra Collection. kimchiman52's
-port: https://github.com/kimchiman52/REPOSITORY-NAME-TO-FILL-IN
+port: https://github.com/kimchiman52/powerstone2-mister
 
 Start Pinedra Collection from the "Pinedra Collection" menu folder. The Games page shows
 every game as a picture, made on the MiSTer from the game's own files

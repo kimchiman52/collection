@@ -16,8 +16,8 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 mkdir -p "$1"
 W=$(cd "$1" && pwd)
 V=$(cat "$HERE/VERSION")
-REPO=kimchiman52/REPOSITORY-NAME-TO-FILL-IN
-SHA=bae0b783a1dcd77c4d3c59103e6a422055b77958fb888c851b7a3d6a19d6c48a     # powerstone2-mister-0.1.0.tar.gz
+REPO=kimchiman52/powerstone2-mister
+SHA=e4eee3a4df613e252dff87e6baf04d985927b2b1e42f295891d0bb32434eb6c1     # powerstone2-mister-0.1.0.tar.gz
 PKG=powerstone2-mister-$V.tar.gz
 URL=https://github.com/$REPO/releases/download/$V/$PKG
 [ -f "$W/$PKG" ] || curl -fsSL -m 300 -o "$W/$PKG" "$URL"

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Power Stone 2 (Capcom's Dreamcast game of 2000) on the Pinedra SPEC VR2 core: the daemon starts this when that core
-# is loaded as "p_Power Stone 2" (pinedra/cores.txt). The program is the game itself, its machine code turned back
-# into C and built to run on the ARM (kimchiman52's port); the core draws for it. Nothing of the game is in Pinedra's
+# is loaded as "p_Power Stone 2" (pinedra/cores.txt). The program is kimchiman52's port of the game; the core draws
+# for it. Nothing of the game is in Pinedra's
 # package: the program comes from its author's release when the game is installed (source.txt), beside this script.
 #
 # The data folder (settings.sh's pnd_data, /media/fat/games/pinedra/powerstone2 unless Pinedra Collection moved it):

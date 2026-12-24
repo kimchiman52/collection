@@ -1,12 +1,8 @@
 # Power Stone 2 (kimchiman52's port)
 
-<https://github.com/kimchiman52/REPOSITORY-NAME-TO-FILL-IN>. Nothing of it is built or carried here: Pinedra Collection
-downloads the release's package, `powerstone2-mister-VERSION.tar.gz`, and unpacks it into `pinedra/powerstone2`, as
-Chaos Field's (`ports/crazytaxi/README.md` describes the pattern). The game runs on the Pinedra SPEC VR2 core 0.2.2, the one
-Pinedra Collection installs, with MiSTer's own main program. The port's standalone release has a main program of its
-own; without it the OSD has no Button check and no Restart. Colour on S-Video and composite needs nothing on core
-0.2.2 (no line in `yc.txt`). On a 15 kHz CRT, set Settings' VSync follows to Analog video: with HDMI there the game
-keeps to the HDMI side's frames, not the CRT's fields.
+<https://github.com/kimchiman52/powerstone2-mister>. Nothing of it is built or carried here: Pinedra Collection
+downloads the release's package, `powerstone2-mister-VERSION.tar.gz`, and unpacks it into `pinedra/powerstone2`.
+On a 15 kHz CRT, set Settings' VSync follows to Analog video.
 
 | File | What |
 |---|---|
@@ -24,8 +20,8 @@ header says it is that release; `prepare.py` checks every image by `1ST_READ.BIN
 Saves: `vmu/`, the memory card.
 
 Licences: no licence stated for the decompilation the program is built on or for the SPEC VR2 port kit it uses; the
-program holds code made from the game's own program file. The package's `THIRD-PARTY.txt` names each part and says
-it is for private use only.
+program holds code made from the game's own program file. The package's `THIRD-PARTY.txt` names each part.
 
-Credits: the port is kimchiman52's, on Subarasheese's Power Stone 2 decompilation and its native port, with the
-Sonic Adventure decompilation's SH-4 maths library (reshaped).
+Credits: the port is kimchiman52's, on Subarasheese's Power Stone 2 decompilation
+(<https://github.com/Subarasheese/powerstone2-decomp>) and its native port, with the Sonic Adventure decompilation's
+SH-4 maths library (reshaped).
