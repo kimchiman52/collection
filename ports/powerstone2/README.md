@@ -2,8 +2,11 @@
 
 <https://github.com/kimchiman52/REPOSITORY-NAME-TO-FILL-IN>. Nothing of it is built or carried here: Pinedra Collection
 downloads the release's package, `powerstone2-mister-VERSION.tar.gz`, and unpacks it into `pinedra/powerstone2`, as
-Chaos Field's (`ports/crazytaxi/README.md` describes the pattern). The game runs on the Pinedra SPEC VR2 core, with
-MiSTer's own main program.
+Chaos Field's (`ports/crazytaxi/README.md` describes the pattern). The game runs on the Pinedra SPEC VR2 core 0.2.2, the one
+Pinedra Collection installs, with MiSTer's own main program. The port's standalone release has a main program of its
+own; without it the OSD has no Button check and no Restart. Colour on S-Video and composite needs nothing on core
+0.2.2 (no line in `yc.txt`). On a 15 kHz CRT, set Settings' VSync follows to Analog video: with HDMI there the game
+keeps to the HDMI side's frames, not the CRT's fields.
 
 | File | What |
 |---|---|

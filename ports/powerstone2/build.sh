@@ -17,7 +17,7 @@ mkdir -p "$1"
 W=$(cd "$1" && pwd)
 V=$(cat "$HERE/VERSION")
 REPO=kimchiman52/REPOSITORY-NAME-TO-FILL-IN
-SHA=f91fc2eb7c2bab3efc44c1114eba72131b18382a2a2b6d15bfc1ac6ebdd87b24     # powerstone2-mister-0.1.0.tar.gz
+SHA=bae0b783a1dcd77c4d3c59103e6a422055b77958fb888c851b7a3d6a19d6c48a     # powerstone2-mister-0.1.0.tar.gz
 PKG=powerstone2-mister-$V.tar.gz
 URL=https://github.com/$REPO/releases/download/$V/$PKG
 [ -f "$W/$PKG" ] || curl -fsSL -m 300 -o "$W/$PKG" "$URL"
